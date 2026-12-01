@@ -1,4 +1,4 @@
-package Stack.GFG_ValidParentheses;
+package Sorting.Stack.GFG_ValidParentheses;
 
 import java.util.Stack;
 

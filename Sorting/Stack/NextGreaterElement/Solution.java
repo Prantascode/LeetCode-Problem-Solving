@@ -1,4 +1,4 @@
-package Stack.NextGreaterElement;
+package Sorting.Stack.NextGreaterElement;
 
 import java.util.Arrays;
 import java.util.HashMap;

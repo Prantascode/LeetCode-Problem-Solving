@@ -1,4 +1,4 @@
-package Stack.DaliyTempreture;
+package Sorting.Stack.DaliyTempreture;
 
 import java.util.Arrays;
 import java.util.Stack;

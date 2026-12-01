@@ -19,7 +19,7 @@ public class Solution {
             sCount[s.charAt(i) - 'a']++;
         }
 
-         for (int i = 0; i <= s.length() - p.length(); i++) {
+        for (int i = 0; i <= s.length() - p.length(); i++) {
             if (isEqual(pCount, sCount)) res.add(i);
 
             if (i + p.length() < s.length()) {
@@ -40,8 +40,8 @@ public class Solution {
     }
 
     public static void main(String[] args) {
-        String s = "cbaebabacd";
-        String p = "abc";
+        String s = "abab";
+        String p = "ab";
         System.out.println(findAnagrams(s, p));
     }
 }

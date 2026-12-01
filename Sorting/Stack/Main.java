@@ -1,5 +1,5 @@
 // Using Array
-package Stack;
+package Sorting.Stack;
 class Stack{
     int top , cap;
     int [] a;

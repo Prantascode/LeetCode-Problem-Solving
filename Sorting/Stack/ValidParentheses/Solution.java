@@ -1,4 +1,4 @@
-package Stack.ValidParentheses;
+package Sorting.Stack.ValidParentheses;
 
 import java.util.Stack;
 

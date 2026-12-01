@@ -1,5 +1,5 @@
 //Using ArrayList
-package Stack;
+package Sorting.Stack;
 
 import java.util.ArrayList;
 

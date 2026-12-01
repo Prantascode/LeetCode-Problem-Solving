@@ -1,4 +1,4 @@
-package Stack.ReverseString;
+package Sorting.Stack.ReverseString;
 
 class Stk{
     int top , cap;
